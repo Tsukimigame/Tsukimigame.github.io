@@ -1,4 +1,1 @@
-# App Store 公開後、デベロッパサイトのルートに配置する。
-# pub ID は AdMob の「アプリ広告収益」→ app-ads.txt の案内に表示される値に置き換える。
-# 例: google.com, pub-xxxxxxxxxxxxxxxx, DIRECT, f08c47fec0942fa0
 google.com, pub-9310184836380584, DIRECT, f08c47fec0942fa0
